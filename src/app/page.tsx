@@ -75,7 +75,7 @@ export default function WebAgency2Page() {
           buttonAnimation="slide-up"
           features={[
             {
-              title: "3D Web Experience",              description: "Cutting-edge visual interactions that keep users engaged.",              bentoComponent: "marquee",              centerIcon: Sparkles,
+              title: "3D Web Experience",              description: "Utilizing WebGL and custom shaders to create immersive environments that dramatically increase user dwell time and brand retention.",              bentoComponent: "marquee",              centerIcon: Sparkles,
               variant: "text",              texts: ["Three.js", "WebGL", "Interactive 3D", "Motion Design", "Immersive UI", "Custom Shaders"],
             },
             {
